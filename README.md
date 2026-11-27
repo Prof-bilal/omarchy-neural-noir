@@ -6,6 +6,14 @@ Neural Noir pairs a near-black interface with cyan signal lines, teal glass surf
 
 ![Neural Noir preview](preview.png)
 
+## Desktop showcase
+
+![Neural Noir wallpaper](screenshots/wallpaper.webp)
+
+| Omarchy menu | Neural Noir dock |
+| --- | --- |
+| ![Omarchy menu](screenshots/menu.webp) | ![Neural Noir dock](screenshots/dock.webp) |
+
 ## Wallpapers
 
 | Neon Rain | Neural Core |
