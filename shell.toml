@@ -1,0 +1,15 @@
+[bar]
+background-alpha = 0.62
+
+[popups]
+background-alpha = 0.78
+border = "hyprland.active-border"
+border-alpha = 0.9
+
+[notifications]
+background = "#0A0D10"
+background-alpha = 0.78
+text = "#E6FFF9"
+border = "hyprland.active-border"
+border-alpha = 0.9
+countdown = "#55F6D5"
