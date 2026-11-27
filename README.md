@@ -4,6 +4,18 @@ A dark Omarchy theme for developers, hackers, and AI-assisted workflows.
 
 Neural Noir pairs a near-black interface with cyan signal lines, teal glass surfaces, and restrained magenta highlights. It ships four 1920×1080 wallpapers and a matching shell surface palette.
 
+![Neural Noir preview](preview.png)
+
+## Wallpapers
+
+| Neon Rain | Neural Core |
+| --- | --- |
+| ![Neon Rain](backgrounds/1-neon-rain.jpg) | ![Neural Core](backgrounds/2-neural-core.jpg) |
+
+| Circuit Signal | Monorail Noir |
+| --- | --- |
+| ![Circuit Signal](backgrounds/3-circuit-signal.jpg) | ![Monorail Noir](backgrounds/4-monorail-noir.jpg) |
+
 ## Install
 
 ```bash
