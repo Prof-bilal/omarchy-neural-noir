@@ -31,27 +31,6 @@ omarchy theme install https://github.com/Prof-bilal/omarchy-neural-noir.git
 omarchy theme set Neural Noir
 ```
 
-## Optional hover dock
-
-The [Neural Noir dock](extras/abullah.dock) is a separate Omarchy Shell plugin. With auto-hide enabled, move the pointer to the bottom center of the screen to reveal it. Move away to hide it again.
-
-From a checkout of this repository, install the plugin into a new directory and enable it in your running Omarchy session:
-
-```bash
-dock_dir="$HOME/.config/omarchy/plugins/abullah.dock"
-mkdir -p "${dock_dir%/*}" &&
-  mkdir "$dock_dir" &&
-  cp extras/abullah.dock/* "$dock_dir/" &&
-  omarchy plugin validate "$dock_dir" &&
-  omarchy-shell shell rescanPlugins &&
-  omarchy plugin enable abullah.dock &&
-  omarchy plugin disable omarchy.dock &&
-  omarchy dock position bottom &&
-  omarchy dock autohide on
-```
-
-If that directory already exists, the commands stop before copying so you can back up and compare your current plugin. To restore the stock dock, run `omarchy plugin disable abullah.dock` followed by `omarchy plugin enable omarchy.dock`.
-
 ## Included
 
 - `colors.toml` — dark cyan/magenta palette
@@ -61,4 +40,4 @@ If that directory already exists, the commands stop before copying so you can ba
 
 Released under the MIT License; see `LICENSE`.
 
-The menu, cursor, Hyprland window styling, and login screen shown in the desktop setup are local customizations.
+The dock, menu, cursor, Hyprland window styling, and login screen shown in the desktop setup are local customizations.
